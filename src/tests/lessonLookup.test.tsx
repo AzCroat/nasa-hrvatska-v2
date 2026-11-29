@@ -178,13 +178,21 @@ describe('both routes are taken, not just the primary one', () => {
     // the dative-locative category, so both honestly name the A1 book drill and the A2 drill.
     // a2conditionalforms (2026-11-13): the A2 conditional drill is also the easier route of the
     // B2 conditional lesson's own drill, so both conditional lessons honestly name it.
+    // b1genitivedeep and a1genitiveintro (2026-11-29): the B1 genitive-deep lesson keeps the genitive
+    // category (the course gate, the picker and the case rotation use it), whose route is the B1 book
+    // drill and whose easier route is the A1 genitive drill; the legacy `declension` lesson shares it.
+    // b1aspectperfective (2026-11-29): the B1 aspect-perfective and the C1 aspect-nuance lessons share
+    // the aspect-perfective category, so both honestly name its B1 book drill.
     expect(plural).toEqual([
       'a1accusativeintro',
+      'a1genitiveintro',
       'a1locativeintro',
       'a1objectpronouns',
       'a1presenttenseverbs',
       'a2conditionalforms',
       'a2dativelocative',
+      'b1aspectperfective',
+      'b1genitivedeep',
     ]);
   });
 });

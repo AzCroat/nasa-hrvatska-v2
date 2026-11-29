@@ -165,9 +165,10 @@ describe('buildSessionActivities', () => {
     const adaptive = await import('../lib/adaptive');
     const getDueCategoryQueue = vi.mocked(adaptive.getDueCategoryQueue);
     getDueCategoryQueue.mockReturnValue([{ category: 'genitive', difficulty: 3 }]);
-    // genitive maps to 'genitivedrill' (A1) — unlocked for an A2 user.
+    // genitive routes to the B1 book drill; for an A2 user that is above their level, so the easier route
+    // (the A1 genitive book drill) is served.
     const acts = buildSessionActivities('A2');
-    expect(acts.find((a) => a.screen === 'genitivedrill')).toBeTruthy();
+    expect(acts.find((a) => a.screen === 'a1genitiveintro')).toBeTruthy();
   });
 
   it('CEFR-gates the adaptive pick: an A1 user does NOT get a locked higher-tier drill', async () => {
@@ -474,8 +475,8 @@ describe('buildSessionActivities — guaranteed grammar/structure slot (G2/G4)',
       { category: 'genitive', difficulty: 3 },
     ]);
     const acts = buildSessionActivities('A2');
-    // P2 adds genitivedrill (grammar); G2 must not exceed the displace invariant.
-    expect(acts.some((a) => a.screen === 'genitivedrill')).toBe(true);
+    // P2 adds the A1 genitive book drill (grammar); G2 must not exceed the displace invariant.
+    expect(acts.some((a) => a.screen === 'a1genitiveintro')).toBe(true);
     const nonCroatia = acts.filter((a) => !CROATIA_IDS.has(a.id));
     expect(nonCroatia.length).toBeLessThanOrEqual(4);
   });
