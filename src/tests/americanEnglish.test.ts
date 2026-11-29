@@ -26,7 +26,7 @@ interface Finding {
 }
 
 const REVIEWED_USAGE: Record<string, number> = {
-  flat: 142, // level ground, a flat tire, a flat tone, the tongue held flat
+  flat: 144, // level ground, a flat tire, a flat tone, the tongue held flat, a flat refusal (2 in the B1 opinions and food drills, 2026-11-28)
   flats: 4, // salt flats, tidal flats
   holiday: 24, // public and religious holidays (3 in the A2 celebrations drill, 1 in the B2 negation drill, 2026-11-26)
   holidays: 18,

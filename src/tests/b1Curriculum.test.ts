@@ -258,16 +258,16 @@ describe('teach → practice coupling stays HONEST at B1', () => {
     // it was uncoupled all along without being recorded as a deliberate
     // omission. The list is a record of judgements, not a census, so absence
     // from it never meant a lesson was served.
-    'opinions-agreeing': 'opinions',
-    'feelings-inner-life': 'feelings',
-    'complaints-problems': 'complaints',
-    bureaucracy: 'bureaucracy',
-    'renting-flat': 'renting',
-    'job-interview': 'job-search',
-    'media-news': 'news',
-    'technology-internet': 'technology',
-    'environment-nature': 'nature',
-    'food-cooking': 'cooking',
+    'opinions-agreeing': 'b1-opinions-agreeing',
+    'feelings-inner-life': 'b1-feelings-inner-life',
+    'complaints-problems': 'b1-complaints-problems',
+    bureaucracy: 'b1-bureaucracy',
+    'renting-flat': 'b1-renting-flat',
+    'job-interview': 'b1-job-interview',
+    'media-news': 'b1-media-news',
+    'technology-internet': 'b1-technology-internet',
+    'environment-nature': 'b1-environment-nature',
+    'food-cooking': 'b1-food-cooking',
   };
 
   it.each(Object.entries(EXPECTED))('%s practises %s', (lesson, category) => {
@@ -314,7 +314,7 @@ describe('teach → practice coupling stays HONEST at B1', () => {
     // is worse: its tag `vocab-b2` is an ALL_CATEGORIES member routed to `znam`,
     // so moving it would change what the adaptive picker serves for a category
     // that has nothing to do with this lesson.
-    expect(CATEGORY_SCREEN_MAP['technology']).toBe('tehnologija');
+    expect(CATEGORY_SCREEN_MAP['b1-technology-internet']).toBe('b1technologyinternet');
     expect(CATEGORY_SCREEN_MAP['vocab-b2']).toBe('znam');
   });
 });

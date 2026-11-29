@@ -17,6 +17,17 @@ const OWN = [
   'infinitive-vs-da',
   'cause-purpose',
   'reported-speech',
+  // Batch 2: ten topic lessons.
+  'job-interview',
+  'media-news',
+  'feelings-inner-life',
+  'opinions-agreeing',
+  'complaints-problems',
+  'bureaucracy',
+  'renting-flat',
+  'technology-internet',
+  'environment-nature',
+  'food-cooking',
 ] as const;
 const camel = (id: string) => id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase());
 const upper = (id: string) => id.toUpperCase().replace(/-/g, '_');

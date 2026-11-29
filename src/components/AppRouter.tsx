@@ -812,16 +812,26 @@ const A1ImperativeNegativeDrill = lazyWithReload(
 const A1InfinitiveCiDrill = lazyWithReload(() => import('./practice/drills/A1InfinitiveCiDrill'));
 const A1FormalAddressDrill = lazyWithReload(() => import('./practice/drills/A1FormalAddressDrill'));
 const A1TravelCroatiaDrill = lazyWithReload(() => import('./practice/drills/A1TravelCroatiaDrill'));
-const OpinionsDrill = lazyWithReload(() => import('./practice/drills/OpinionsDrill'));
-const FeelingsDrill = lazyWithReload(() => import('./practice/drills/FeelingsDrill'));
-const ComplaintsDrill = lazyWithReload(() => import('./practice/drills/ComplaintsDrill'));
-const BureaucracyDrill = lazyWithReload(() => import('./practice/drills/BureaucracyDrill'));
-const RentingDrill = lazyWithReload(() => import('./practice/drills/RentingDrill'));
-const JobSearchDrill = lazyWithReload(() => import('./practice/drills/JobSearchDrill'));
-const NewsDrill = lazyWithReload(() => import('./practice/drills/NewsDrill'));
-const TechnologyDrill = lazyWithReload(() => import('./practice/drills/TechnologyDrill'));
-const NatureDrill = lazyWithReload(() => import('./practice/drills/NatureDrill'));
-const CookingDrill = lazyWithReload(() => import('./practice/drills/CookingDrill'));
+const B1OpinionsAgreeingDrill = lazyWithReload(
+  () => import('./practice/drills/B1OpinionsAgreeingDrill'),
+);
+const B1FeelingsInnerLifeDrill = lazyWithReload(
+  () => import('./practice/drills/B1FeelingsInnerLifeDrill'),
+);
+const B1ComplaintsProblemsDrill = lazyWithReload(
+  () => import('./practice/drills/B1ComplaintsProblemsDrill'),
+);
+const B1BureaucracyDrill = lazyWithReload(() => import('./practice/drills/B1BureaucracyDrill'));
+const B1RentingFlatDrill = lazyWithReload(() => import('./practice/drills/B1RentingFlatDrill'));
+const B1JobInterviewDrill = lazyWithReload(() => import('./practice/drills/B1JobInterviewDrill'));
+const B1MediaNewsDrill = lazyWithReload(() => import('./practice/drills/B1MediaNewsDrill'));
+const B1TechnologyInternetDrill = lazyWithReload(
+  () => import('./practice/drills/B1TechnologyInternetDrill'),
+);
+const B1EnvironmentNatureDrill = lazyWithReload(
+  () => import('./practice/drills/B1EnvironmentNatureDrill'),
+);
+const B1FoodCookingDrill = lazyWithReload(() => import('./practice/drills/B1FoodCookingDrill'));
 const HedgingDrill = lazyWithReload(() => import('./practice/drills/HedgingDrill'));
 const AbstractDrill = lazyWithReload(() => import('./practice/drills/AbstractDrill'));
 const RegistersDrill = lazyWithReload(() => import('./practice/drills/RegistersDrill'));
@@ -4164,54 +4174,54 @@ export default function AppRouter(props: Record<string, any>) {
             <A1TravelCroatiaDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'misljenje' && (
-          <ScreenErrorBoundary key="misljenje" name="misljenje">
-            <OpinionsDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1opinionsagreeing' && (
+          <ScreenErrorBoundary key="b1opinionsagreeing" name="b1opinionsagreeing">
+            <B1OpinionsAgreeingDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'osjecaji' && (
-          <ScreenErrorBoundary key="osjecaji" name="osjecaji">
-            <FeelingsDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1feelingsinnerlife' && (
+          <ScreenErrorBoundary key="b1feelingsinnerlife" name="b1feelingsinnerlife">
+            <B1FeelingsInnerLifeDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'zalbe' && (
-          <ScreenErrorBoundary key="zalbe" name="zalbe">
-            <ComplaintsDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1complaintsproblems' && (
+          <ScreenErrorBoundary key="b1complaintsproblems" name="b1complaintsproblems">
+            <B1ComplaintsProblemsDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'salter' && (
-          <ScreenErrorBoundary key="salter" name="salter">
-            <BureaucracyDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1bureaucracy' && (
+          <ScreenErrorBoundary key="b1bureaucracy" name="b1bureaucracy">
+            <B1BureaucracyDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'najam' && (
-          <ScreenErrorBoundary key="najam" name="najam">
-            <RentingDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1rentingflat' && (
+          <ScreenErrorBoundary key="b1rentingflat" name="b1rentingflat">
+            <B1RentingFlatDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'zivotopis' && (
-          <ScreenErrorBoundary key="zivotopis" name="zivotopis">
-            <JobSearchDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1jobinterview' && (
+          <ScreenErrorBoundary key="b1jobinterview" name="b1jobinterview">
+            <B1JobInterviewDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'mediji' && (
-          <ScreenErrorBoundary key="mediji" name="mediji">
-            <NewsDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1medianews' && (
+          <ScreenErrorBoundary key="b1medianews" name="b1medianews">
+            <B1MediaNewsDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'tehnologija' && (
-          <ScreenErrorBoundary key="tehnologija" name="tehnologija">
-            <TechnologyDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1technologyinternet' && (
+          <ScreenErrorBoundary key="b1technologyinternet" name="b1technologyinternet">
+            <B1TechnologyInternetDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'priroda' && (
-          <ScreenErrorBoundary key="priroda" name="priroda">
-            <NatureDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1environmentnature' && (
+          <ScreenErrorBoundary key="b1environmentnature" name="b1environmentnature">
+            <B1EnvironmentNatureDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
-        {currentScreen === 'kuhanje' && (
-          <ScreenErrorBoundary key="kuhanje" name="kuhanje">
-            <CookingDrill goBack={goBack} award={award} />
+        {currentScreen === 'b1foodcooking' && (
+          <ScreenErrorBoundary key="b1foodcooking" name="b1foodcooking">
+            <B1FoodCookingDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
         {currentScreen === 'ograde' && (
