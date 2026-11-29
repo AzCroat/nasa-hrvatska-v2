@@ -79,16 +79,41 @@ const PROGRAMME_DRILLS: {
   // specific to this block: five of the ten have a same-named REFERENCE screen
   // in the pool, so a wrong tag would be easy to write and hard to see.
   // B1 topical block (2026-08-30). Ten authored banks.
-  { screen: 'misljenje', category: 'opinions', lesson: 'opinions-agreeing', cefr: 'B1' },
-  { screen: 'osjecaji', category: 'feelings', lesson: 'feelings-inner-life', cefr: 'B1' },
-  { screen: 'zalbe', category: 'complaints', lesson: 'complaints-problems', cefr: 'B1' },
-  { screen: 'salter', category: 'bureaucracy', lesson: 'bureaucracy', cefr: 'B1' },
-  { screen: 'najam', category: 'renting', lesson: 'renting-flat', cefr: 'B1' },
-  { screen: 'zivotopis', category: 'job-search', lesson: 'job-interview', cefr: 'B1' },
-  { screen: 'mediji', category: 'news', lesson: 'media-news', cefr: 'B1' },
-  { screen: 'tehnologija', category: 'technology', lesson: 'technology-internet', cefr: 'B1' },
-  { screen: 'priroda', category: 'nature', lesson: 'environment-nature', cefr: 'B1' },
-  { screen: 'kuhanje', category: 'cooking', lesson: 'food-cooking', cefr: 'B1' },
+  {
+    screen: 'b1opinionsagreeing',
+    category: 'b1-opinions-agreeing',
+    lesson: 'opinions-agreeing',
+    cefr: 'B1',
+  },
+  {
+    screen: 'b1feelingsinnerlife',
+    category: 'b1-feelings-inner-life',
+    lesson: 'feelings-inner-life',
+    cefr: 'B1',
+  },
+  {
+    screen: 'b1complaintsproblems',
+    category: 'b1-complaints-problems',
+    lesson: 'complaints-problems',
+    cefr: 'B1',
+  },
+  { screen: 'b1bureaucracy', category: 'b1-bureaucracy', lesson: 'bureaucracy', cefr: 'B1' },
+  { screen: 'b1rentingflat', category: 'b1-renting-flat', lesson: 'renting-flat', cefr: 'B1' },
+  { screen: 'b1jobinterview', category: 'b1-job-interview', lesson: 'job-interview', cefr: 'B1' },
+  { screen: 'b1medianews', category: 'b1-media-news', lesson: 'media-news', cefr: 'B1' },
+  {
+    screen: 'b1technologyinternet',
+    category: 'b1-technology-internet',
+    lesson: 'technology-internet',
+    cefr: 'B1',
+  },
+  {
+    screen: 'b1environmentnature',
+    category: 'b1-environment-nature',
+    lesson: 'environment-nature',
+    cefr: 'B1',
+  },
+  { screen: 'b1foodcooking', category: 'b1-food-cooking', lesson: 'food-cooking', cefr: 'B1' },
   // B2 functional block (2026-08-30). Twelve authored banks.
   { screen: 'ograde', category: 'hedging', lesson: 'hedging-precision', cefr: 'B2' },
   { screen: 'apstraktno', category: 'abstract', lesson: 'abstract-topics', cefr: 'B2' },

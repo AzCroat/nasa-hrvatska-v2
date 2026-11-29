@@ -431,16 +431,16 @@ export type SkillCategory =
   // participle agreeing with the applicant, the verbless headline, the native
   // against international word layer, the named winds, and the recipe's
   // imperative plus genitive.
-  | 'opinions'
-  | 'feelings'
-  | 'complaints'
-  | 'bureaucracy'
-  | 'renting'
-  | 'job-search'
-  | 'news'
-  | 'technology'
-  | 'nature'
-  | 'cooking'
+  | 'b1-opinions-agreeing'
+  | 'b1-feelings-inner-life'
+  | 'b1-complaints-problems'
+  | 'b1-bureaucracy'
+  | 'b1-renting-flat'
+  | 'b1-job-interview'
+  | 'b1-media-news'
+  | 'b1-technology-internet'
+  | 'b1-environment-nature'
+  | 'b1-food-cooking'
   // Pool-only tags (practice programme, B2 FUNCTIONAL block, 2026-08-30). The
   // level's second half: the fixed `u tome što` frame, hedging on two
   // independent axes, -ost nouns and the prepositions the discussion verbs

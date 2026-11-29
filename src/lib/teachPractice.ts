@@ -431,16 +431,16 @@ export const LESSON_TAUGHT_CATEGORY: Readonly<Record<string, SkillCategory>> = {
   // B1 topical block (2026-08-30). The last ten topical lessons at B1; the
   // three B1 lessons still unmapped after this are grammar (time-duration,
   // position-placement, real-conditions), none of which has a drill anywhere.
-  'opinions-agreeing': 'opinions',
-  'feelings-inner-life': 'feelings',
-  'complaints-problems': 'complaints',
-  bureaucracy: 'bureaucracy',
-  'renting-flat': 'renting',
-  'job-interview': 'job-search',
-  'media-news': 'news',
-  'technology-internet': 'technology',
-  'environment-nature': 'nature',
-  'food-cooking': 'cooking',
+  'opinions-agreeing': 'b1-opinions-agreeing',
+  'feelings-inner-life': 'b1-feelings-inner-life',
+  'complaints-problems': 'b1-complaints-problems',
+  bureaucracy: 'b1-bureaucracy',
+  'renting-flat': 'b1-renting-flat',
+  'job-interview': 'b1-job-interview',
+  'media-news': 'b1-media-news',
+  'technology-internet': 'b1-technology-internet',
+  'environment-nature': 'b1-environment-nature',
+  'food-cooking': 'b1-food-cooking',
   // B2 functional block (2026-08-30): the level's second half. The three B2
   // lessons still unmapped after this are grammar (wishes-regrets,
   // modal-nuance, prepositions-advanced).

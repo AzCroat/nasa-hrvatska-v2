@@ -462,16 +462,16 @@ export const SKILL_GROUP: Record<SkillCategory, SkillGroup> = {
   // uključene*), accusative plural (*kućne ljubimce*) and locative with an
   // ordinal (*na četvrtom katu*). A learner doing it practises case, whatever
   // the lesson is called.
-  opinions: 'syntax',
-  feelings: 'case',
-  complaints: 'verb',
-  bureaucracy: 'verb',
-  renting: 'case',
-  'job-search': 'verb',
-  news: 'syntax',
-  technology: 'vocab',
-  nature: 'vocab',
-  cooking: 'verb',
+  'b1-opinions-agreeing': 'syntax',
+  'b1-feelings-inner-life': 'case',
+  'b1-complaints-problems': 'verb',
+  'b1-bureaucracy': 'verb',
+  'b1-renting-flat': 'case',
+  'b1-job-interview': 'verb',
+  'b1-media-news': 'syntax',
+  'b1-technology-internet': 'vocab',
+  'b1-environment-nature': 'vocab',
+  'b1-food-cooking': 'verb',
   // B2 functional block (2026-08-30), grouped by the structure each drill
   // tests. `abstract` is declension plus fixed prepositions, so 'case'.
   // `argument` and `registers` are clause-level operations (the u tome što
