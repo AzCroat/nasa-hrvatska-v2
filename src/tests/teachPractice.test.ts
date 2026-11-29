@@ -206,7 +206,7 @@ describe('the session slot', () => {
   it('claims a slot for the drill that practises what was just taught', () => {
     recordLessonTaught('genitive-deep');
     const act = resolveTaughtPracticeActivity('B1', new Set());
-    expect(act?.screen).toBe('genitivedrill');
+    expect(act?.screen).toBe('b1genitivedeep');
     expect(act?.category).toBe('genitive');
     expect(act?.id).toBe('taught_genitive');
   });
@@ -227,7 +227,9 @@ describe('the session slot', () => {
 
   it('does not double-book a screen the session already queued', () => {
     recordLessonTaught('genitive-deep');
-    expect(resolveTaughtPracticeActivity('B1', new Set(['genitivedrill']))).toBeNull();
+    expect(
+      resolveTaughtPracticeActivity('B1', new Set(['b1genitivedeep', 'a1genitiveintro'])),
+    ).toBeNull();
   });
 
   it('falls through to the next pending category when the first is unusable', () => {

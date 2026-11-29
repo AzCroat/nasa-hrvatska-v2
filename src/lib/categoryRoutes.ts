@@ -19,7 +19,7 @@ import { CEFR_EXERCISE_POOL } from './sessionPools';
 
 /** Maps adaptive SkillCategory → exercise screen id */
 export const CATEGORY_SCREEN_MAP: Partial<Record<SkillCategory, string>> = {
-  genitive: 'genitivedrill',
+  genitive: 'b1genitivedeep',
   accusative: 'accusativedrill',
   // 'nominative' is not in ALL_CATEGORIES, so the adaptive queue never picks it
   // and this row is inert for resolveAdaptiveActivity. It exists for the teach →
@@ -456,8 +456,8 @@ export const CATEGORY_SCREEN_MAP: Partial<Record<SkillCategory, string>> = {
   vocative: 'vocative',
   'past-tense': 'cloze',
   'future-tense': 'future',
-  'aspect-imperfective': 'aspectdrill',
-  'aspect-perfective': 'aspectdrill',
+  'aspect-imperfective': 'b1aspectimperfective',
+  'aspect-perfective': 'b1aspectperfective',
   'aspect-negation': 'b2aspectnegation',
   conditional: 'cloze',
   clitics: 'clitic',
@@ -521,6 +521,9 @@ export const CATEGORY_EASIER_SCREEN: Partial<Record<SkillCategory, string>> = {
   // aspect-negation keeps its category (the picker and conjugation lab use it); the B2 book drill is
   // the route and the A2 aspect screen is the easier route.
   'aspect-negation': 'aspectdrill',
+  // genitive keeps its category (the course gate, the picker and the case rotation use it); the B1 book drill is
+  // the route and the A1 genitive drill is the easier route. The old `genitivedrill` screen stays in the pool and map.
+  genitive: 'a1genitiveintro',
 };
 
 // Screen → CEFR lookup derived from the pool. Used to CEFR-gate the adaptive

@@ -512,6 +512,27 @@ export const PRACTICE_PROGRAMME_ENTRIES: CefrPoolEntry[] = [
     category: 'b1-indefinites',
   },
   {
+    id: 'b1genitivedeep',
+    label: '🔑 Genitiv: čiji, čega, bez',
+    screen: 'b1genitivedeep',
+    cefr: 'B1',
+    category: 'genitive',
+  },
+  {
+    id: 'b1aspectimperfective',
+    label: '⏳ Nesvršeni vid',
+    screen: 'b1aspectimperfective',
+    cefr: 'B1',
+    category: 'aspect-imperfective',
+  },
+  {
+    id: 'b1aspectperfective',
+    label: '✅ Svršeni vid',
+    screen: 'b1aspectperfective',
+    cefr: 'B1',
+    category: 'aspect-perfective',
+  },
+  {
     id: 'b1timeduration',
     label: '⏳ Trajanje',
     screen: 'b1timeduration',

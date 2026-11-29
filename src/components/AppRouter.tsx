@@ -877,6 +877,13 @@ const B1ConjunctionsDrill = lazyWithReload(() => import('./practice/drills/B1Con
 const B1RelativeKojiDrill = lazyWithReload(() => import('./practice/drills/B1RelativeKojiDrill'));
 const B1IndefinitesDrill = lazyWithReload(() => import('./practice/drills/B1IndefinitesDrill'));
 const B1TimeDurationDrill = lazyWithReload(() => import('./practice/drills/B1TimeDurationDrill'));
+const B1AspectPerfectiveDrill = lazyWithReload(
+  () => import('./practice/drills/B1AspectPerfectiveDrill'),
+);
+const B1AspectImperfectiveDrill = lazyWithReload(
+  () => import('./practice/drills/B1AspectImperfectiveDrill'),
+);
+const B1GenitiveDeepDrill = lazyWithReload(() => import('./practice/drills/B1GenitiveDeepDrill'));
 const B1PositionPlacementDrill = lazyWithReload(
   () => import('./practice/drills/B1PositionPlacementDrill'),
 );
@@ -4412,6 +4419,21 @@ export default function AppRouter(props: Record<string, any>) {
         {currentScreen === 'b1indefinites' && (
           <ScreenErrorBoundary key="b1indefinites" name="b1indefinites">
             <B1IndefinitesDrill goBack={goBack} award={award} />
+          </ScreenErrorBoundary>
+        )}
+        {currentScreen === 'b1genitivedeep' && (
+          <ScreenErrorBoundary key="b1genitivedeep" name="b1genitivedeep">
+            <B1GenitiveDeepDrill goBack={goBack} award={award} />
+          </ScreenErrorBoundary>
+        )}
+        {currentScreen === 'b1aspectimperfective' && (
+          <ScreenErrorBoundary key="b1aspectimperfective" name="b1aspectimperfective">
+            <B1AspectImperfectiveDrill goBack={goBack} award={award} />
+          </ScreenErrorBoundary>
+        )}
+        {currentScreen === 'b1aspectperfective' && (
+          <ScreenErrorBoundary key="b1aspectperfective" name="b1aspectperfective">
+            <B1AspectPerfectiveDrill goBack={goBack} award={award} />
           </ScreenErrorBoundary>
         )}
         {currentScreen === 'b1timeduration' && (
